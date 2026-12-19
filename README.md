@@ -8,7 +8,7 @@
 
 ---
 
-### 🚀 Tecnologias & Ferramentas
+### Tecnologias & Ferramentas
 
 <div align="left">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
@@ -23,9 +23,9 @@
 
 ### 🌱 Foco Atual
 
-- 💻 Aprimorando lógica de programação, manipulação de DOM e consumo de APIs com **JavaScript**
-- 🎨 Criando interfaces responsivas e layouts modernos com **HTML5 & CSS3**
-- 📚 Explorando **TypeScript**, **Python** e boas práticas de versionamento com **Git**
+- Aprimorando lógica de programação, manipulação de DOM e consumo de APIs com **JavaScript**
+- Criando interfaces responsivas e layouts modernos com **HTML5 & CSS3**
+- Explorando **TypeScript**, **Python** e boas práticas de versionamento com **Git**
 
 ---
 
